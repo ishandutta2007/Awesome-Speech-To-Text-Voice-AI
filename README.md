@@ -1,273 +1,127 @@
 # Awesome-Speech-To-Text-Voice-AI
 
-## Top Speech-to-Text & Voice AI Tools Ecosystem
-
-
-
-**Curated List of SaaS/Hosted Platforms & Open-Source GitHub Projects**  
-
-*Focused on Automatic Speech Recognition (ASR), Real-Time Transcription, Text-to-Speech (TTS), Speaker Diarization, Voice Cloning & Conversational Voice Agents*  
-
-**Last updated: December 2026**
-
-
-
-This repository tracks notable **SaaS/hosted platforms** and **open-source projects** for **Speech-to-Text & Voice AI**. These systems power real-time and batch Automatic Speech Recognition (ASR), word-level timestamping, speaker diarization, neural Text-to-Speech (TTS), voice activity detection (VAD), and ultra-low-latency conversational voice agents.
-
-
-
-**Examples** include Oracle Speech, Deepgram, AssemblyAI, OpenAI Whisper, ElevenLabs, Google Cloud Speech-to-Text, Amazon Transcribe, Rev AI, Speechmatics, and Gladia (the category leaders).
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for Whisper-based ASR engines, C++/GPU high-speed transcription servers, speaker diarization pipelines, neural TTS and voice cloning models, and real-time WebRTC voice agent frameworks — ideal for AI engineers, speech researchers, and developers building private, low-latency voice interfaces.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Oracle Cloud Infrastructure (OCI) Speech](https://oracle.com)**  
-
-  Enterprise cloud ASR service converting audio and video files into accurate, punctuated transcripts with timestamps, speaker diarization, and custom vocabulary support.
-
-
-
-- **[Deepgram](https://deepgram.com)**  
-
-  High-speed voice AI platform offering Nova speech-to-text, Aura text-to-speech, and Voice Agent APIs engineered for ultra-low-latency real-time streaming.
-
-
-
-- **[AssemblyAI](https://assemblyai.com)**  
-
-  Developer-first Speech AI API providing production-grade transcription, speaker labels, PII redaction, sentiment analysis, and LeMUR audio intelligence.
-
-
-
-- **[OpenAI Audio & Realtime API (Whisper / GPT-4o Audio)](https://openai.com)**  
-
-  Cloud speech-to-text, text-to-speech, and multimodal speech-to-speech Realtime API for low-latency conversational voice assistants.
-
-
-
-- **[ElevenLabs](https://elevenlabs.io)**  
-
-  Leading generative voice AI platform specializing in lifelike neural Text-to-Speech, voice cloning, AI dubbing, Scribe ASR, and conversational agents.
-
-
-
-- **[Google Cloud Speech-to-Text](https://google.com)**  
-
-  Managed Google AI service powered by Chirp foundation models supporting 125+ languages, streaming recognition, noise robustness, and medical/telephony models.
-
-
-
-- **[Amazon Transcribe](https://amazon.com)**  
-
-  AWS managed automatic speech recognition service featuring real-time streaming, call analytics, custom language models, and automatic PII redaction.
-
-
-
-- **[Rev AI](https://rev.ai)**  
-
-  Enterprise speech-to-text and audio intelligence API delivering high-accuracy asynchronous and streaming transcription with topic extraction and sentiment scoring.
-
-
-
-- **[Speechmatics](https://speechmatics.com)**  
-
-  Autonomous speech recognition platform known for broad accent/dialect inclusivity across 50+ languages, real-time diarization, and on-premise deployment options.
-
-
-
-- **[Gladia](https://gladia.io)**  
-
-  Real-time audio intelligence and transcription API optimized for virtual meetings, contact centers, and live multilingual translation with sub-second latency.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[OpenAI Whisper](https://github.com)**  
-
-  Foundational open-source multilingual Automatic Speech Recognition (ASR) and speech translation model trained on 680,000+ hours of diverse audio.
-
-
-
-- **[faster-whisper](https://github.com)**  
-
-  High-speed reimplementation of OpenAI Whisper using CTranslate2, delivering up to 4x faster transcription with lower GPU/CPU memory usage and INT8 quantization.
-
-
-
-- **[whisper.cpp](https://github.com)**  
-
-  Zero-dependency C/C++ port of OpenAI Whisper enabling fast local and edge inference across CPUs, Apple Silicon, CUDA, and mobile devices.
-
-
-
-- **[WhisperX](https://github.com)**  
-
-  Open-source ASR pipeline extending Whisper with forced phoneme alignment for accurate word-level timestamps, Voice Activity Detection (VAD), and speaker diarization.
-
-
-
-- **[WhisperLiveKit / WhisperLive](https://github.com)**  
-
-  Real-time, low-latency streaming transcription server built atop faster-whisper and whisper.cpp for live microphone and WebRTC audio feeds.
-
-
-
-- **[NVIDIA NeMo (ASR & Speech Toolkit)](https://github.com)**  
-
-  Enterprise-grade open-source conversational AI framework featuring state-of-the-art Conformer, Parakeet, and Canary ASR models alongside diarization and TTS.
-
-
-
-- **[ESPnet](https://github.com)**  
-
-  Comprehensive end-to-end open-source speech processing toolkit covering ASR, Text-to-Speech, speech translation, voice conversion, and speech enhancement.
-
-
-
-- **[Kaldi](https://github.com)**  
-
-  Industry-standard open-source speech recognition research toolkit written in C++ powering classical and hybrid acoustic/language modeling pipelines.
-
-
-
-- **[Vosk](https://github.com)**  
-
-  Lightweight, offline open-source speech recognition toolkit supporting 20+ languages with small 50MB models ideal for mobile, Raspberry Pi, and embedded devices.
-
-
-
-- **[Coqui TTS (`coqui-ai/TTS` / `idiap/coqui-ai-TTS`)](https://github.com)**  
-
-  Popular open-source deep learning toolkit for Text-to-Speech (XTTS, VITS, Bark) supporting zero-shot cross-lingual voice cloning from short audio samples.
-
-
-
-- **[Piper](https://github.com)**  
-
-  Fast, local neural Text-to-Speech system built on VITS and ONNX Runtime, optimized to run smoothly on edge hardware like Raspberry Pi.
-
-
-
-- **[Kokoro TTS (`hexgrad/kokoro`)](https://github.com)**  
-
-  Lightweight, ultra-fast open-weights 82M-parameter Text-to-Speech model delivering natural-sounding speech synthesis at a fraction of typical compute costs.
-
-
-
-- **[Fish Speech](https://github.com)**  
-
-  Next-generation open-source multilingual Text-to-Speech and zero-shot voice cloning engine featuring fast inference and expressive prosody control.
-
-
-
-- **[ChatTTS](https://github.com)**  
-
-  Open-source generative Text-to-Speech model optimized specifically for dialogue scenarios, fine-grained laughter/pause control, and conversational agents.
-
-
-
-- **[pyannote.audio](https://github.com)**  
-
-  Leading open-source Python toolkit for neural speaker diarization ("who spoke when"), voice activity detection, and overlapped speech detection.
-
-
-
-- **[Silero VAD](https://github.com)**  
-
-  Pre-trained, enterprise-grade open-source Voice Activity Detector (VAD) running in under 1ms per audio chunk on CPU for real-time speech segmentation.
-
-
-
-- **[Pipecat](https://github.com)**  
-
-  Open-source Python framework for building real-time multimodal and conversational voice AI agents connecting VAD, ASR, LLMs, and TTS over WebRTC/WebSockets.
-
-
-
-- **[LiveKit Agents](https://github.com)**  
-
-  Open-source framework for building programmable, ultra-low-latency voice and video AI agents with built-in turn detection, interruption handling, and WebRTC transport.
-
-
-
-- **[Vocode](https://github.com)**  
-
-  Open-source developer library for building voice-based LLM applications across phone calls, Zoom meetings, and browser audio streams.
-
-
-
-- **[IndicTrans2 / AI4Bharat IndicWhisper & IndicTTS](https://github.com)**  
-
-  Open-source speech recognition and synthesis models built specifically for Indian languages and regional dialects.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Moonshine (Useful Sensors)](https://github.com)** for fast, compact open-source ASR models engineered specifically for real-time on-device transcription.
-
-- **[SenseVoice (FunAudioLLM)](https://github.com)** for a multilingual speech foundation model supporting ASR, emotion recognition, and audio event detection.
-
-- **[MeloTTS](https://github.com)** for a high-quality, multi-lingual open-source Text-to-Speech library capable of real-time CPU inference.
-
-- **[StyleTTS 2](https://github.com)** for human-level open-source Text-to-Speech utilizing style diffusion and adversarial training.
-
-- **[DeepFilterNet](https://github.com)** for low-complexity, real-time open-source speech enhancement and background noise suppression prior to ASR.
-
-
-
-**Frameworks for building custom systems**: Combine **Silero VAD + DeepFilterNet** (noise suppression & speech segmentation), **faster-whisper + pyannote.audio** (real-time ASR & speaker diarization), **Kokoro TTS** or **Piper** (low-latency neural voice synthesis), and **Pipecat** or **LiveKit Agents** (WebRTC conversational turn-taking & LLM orchestration) for a complete open-source Speech-to-Text & Voice AI stack.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Speech-to-Text & Voice AI" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"/>
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome"/>
+  <img src="https://img.shields.io/badge/Updated-Dec%202026-blue?style=flat-square" alt="Updated"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square" /></a>
+</p>
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The **Speech-to-Text & Voice AI** market is estimated at **$18.5B in 2024**, projected to reach **$55B+ by 2030** (CAGR ~20%). The sector is **moderately concentrated** — dominated by a few hyperscalers (Google, Amazon, Microsoft, OpenAI) and specialist leaders (Deepgram, AssemblyAI, ElevenLabs, Speechmatics) — but with a vibrant open-source ecosystem (Whisper, Coqui, Pipecat, LiveKit) enabling private, low-latency deployments. No single "winner-take-all"; differentiation centers on latency, accuracy, language coverage, and developer experience.
+
+---
+
+## ☁️ SaaS/Hosted Platforms
+
+| # | Platform | Pricing (Starting Tier) | Free Tier / Trial | Company Size (Valuation/Revenue) | Key Capabilities |
+|---|----------|------------------------|-------------------|----------------------------------|------------------|
+| 1 | **Google Cloud Speech-to-Text** | $0.006/min (Chirp); $1.44/hr (V2) | 60 min/month free forever | **$2.1T** (Alphabet) | 125+ langs, streaming, medical/telephony models, noise robustness |
+| 2 | **Amazon Transcribe** | $0.024/min (batch); $0.048/min (streaming) | 60 min/month free for 12 months | **$1.9T** (Amazon) | Real-time, call analytics, custom LM, PII redaction |
+| 3 | **Microsoft Azure AI Speech** | $1/hr (standard); $1.40/hr (custom) | 5 hrs/month free forever | **$3.1T** (Microsoft) | 100+ langs, real-time, custom neural voice, speaker diarization |
+| 4 | **OpenAI Audio & Realtime API** | $0.006/min (Whisper); $0.06/min (GPT-4o Realtime) | $5 free credit (trial) | **$157B** (valuation) | Whisper STT, TTS, multimodal Realtime API, low-latency voice agents |
+| 5 | **ElevenLabs** | $5/mo (30k chars); $22/mo (100k chars) | 10k chars/month free forever | **$1.1B** (valuation, 2024) | Neural TTS, voice cloning, dubbing, Scribe ASR, conversational agents |
+| 6 | **Deepgram** | $0.0043/min (Nova-2); $0.0077/min (Nova-3) | $200 free credit (trial) | **$1.2B** (valuation, 2024) | Nova STT, Aura TTS, Voice Agent APIs, ultra-low latency |
+| 7 | **AssemblyAI** | $0.01/sec (Core); $0.015/sec (Nano) | 100 hrs free (trial) | **$1.5B** (valuation, 2024) | LeMUR audio intelligence, PII redaction, sentiment, speaker labels |
+| 8 | **Speechmatics** | $0.008/min (batch); $0.012/min (realtime) | 8 hrs/month free forever | **$450M** (valuation) | 50+ langs, accent inclusivity, on-premise option, real-time diarization |
+| 9 | **Rev AI** | $0.035/min (async); $0.075/min (streaming) | 5 hrs free (trial) | **$200M+** (revenue) | High-accuracy async/streaming, topic extraction, sentiment |
+| 10 | **Gladia** | $0.006/min (batch); $0.012/min (realtime) | 10 hrs free (trial) | **$100M+** (valuation) | Real-time multilingual translation, virtual meetings, contact centers |
+| 11 | **Oracle OCI Speech** | $0.005/min (batch); $0.01/min (streaming) | 5 hrs/month free forever | **$470B** (Oracle) | Enterprise ASR, custom vocabulary, speaker diarization, punctuation |
+
+> **Sorting:** By company valuation (descending). Hyperscalers (Google, Amazon, Microsoft, Oracle) lead by market cap; pure-play Voice AI unicorns (OpenAI, AssemblyAI, Deepgram, ElevenLabs) follow; specialized ASR/TTS vendors round out the list.
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+| Stars | Project | Description | Primary Focus |
+|-------|---------|-------------|---------------|
+| [![openai/whisper](https://img.shields.io/github/stars/openai/whisper?style=social&color=white)](https://github.com/openai/whisper/stargazers) | **[OpenAI Whisper](https://github.com/openai/whisper)** | Foundational multilingual ASR & speech translation (680k+ hrs training) | ASR / Translation |
+| [![ggerganov/whisper.cpp](https://img.shields.io/github/stars/ggerganov/whisper.cpp?style=social&color=white)](https://github.com/ggerganov/whisper.cpp/stargazers) | **[whisper.cpp](https://github.com/ggerganov/whisper.cpp)** | Zero-dep C/C++ port for fast local/edge inference (CPU, Apple Silicon, CUDA, mobile) | ASR / Edge |
+| [![SYSTRAN/faster-whisper](https://img.shields.io/github/stars/SYSTRAN/faster-whisper?style=social&color=white)](https://github.com/SYSTRAN/faster-whisper/stargazers) | **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** | CTranslate2 reimplementation: 4× faster, INT8 quantization, lower VRAM | ASR / Speed |
+| [![m-bain/whisperX](https://img.shields.io/github/stars/m-bain/whisperX?style=social&color=white)](https://github.com/m-bain/whisperX/stargazers) | **[WhisperX](https://github.com/m-bain/whisperX)** | Forced alignment for word-level timestamps, VAD, speaker diarization pipeline | ASR + Diarization |
+| [![coqui-ai/TTS](https://img.shields.io/github/stars/coqui-ai/TTS?style=social&color=white)](https://github.com/coqui-ai/TTS/stargazers) | **[Coqui TTS](https://github.com/coqui-ai/TTS)** | XTTS v2, VITS, Bark — zero-shot cross-lingual voice cloning from short samples | TTS / Voice Clone |
+| [![NVIDIA/NeMo](https://img.shields.io/github/stars/NVIDIA/NeMo?style=social&color=white)](https://github.com/NVIDIA/NeMo/stargazers) | **[NVIDIA NeMo](https://github.com/NVIDIA/NeMo)** | Enterprise-grade Conformer, Parakeet, Canary ASR + TTS + diarization toolkit | ASR / TTS / Diarization |
+| [![pyannote/pyannote-audio](https://img.shields.io/github/stars/pyannote/pyannote-audio?style=social&color=white)](https://github.com/pyannote/pyannote-audio/stargazers) | **[pyannote.audio](https://github.com/pyannote/pyannote-audio)** | Neural speaker diarization, VAD, overlapped speech detection | Diarization / VAD |
+| [![snipsco/Silero-VAD](https://img.shields.io/github/stars/snipsco/Silero-VAD?style=social&color=white)](https://github.com/snipsco/Silero-VAD/stargazers) | **[Silero VAD](https://github.com/snipsco/Silero-VAD)** | Enterprise-grade VAD, <1ms/chunk on CPU, real-time speech segmentation | VAD |
+| [![rhasspy/piper](https://img.shields.io/github/stars/rhasspy/piper?style=social&color=white)](https://github.com/rhasspy/piper/stargazers) | **[Piper](https://github.com/rhasspy/piper)** | Fast local neural TTS (VITS + ONNX), optimized for Raspberry Pi / edge | TTS / Edge |
+| [![hexgrad/kokoro](https://img.shields.io/github/stars/hexgrad/kokoro?style=social&color=white)](https://github.com/hexgrad/kokoro/stargazers) | **[Kokoro TTS](https://github.com/hexgrad/kokoro)** | 82M-param ultra-fast open-weights TTS, natural synthesis at low compute | TTS / Speed |
+| [![fishaudio/fish-speech](https://img.shields.io/github/stars/fishaudio/fish-speech?style=social&color=white)](https://github.com/fishaudio/fish-speech/stargazers) | **[Fish Speech](https://github.com/fishaudio/fish-speech)** | Next-gen multilingual TTS + zero-shot voice cloning, expressive prosody | TTS / Voice Clone |
+| [![2noise/ChatTTS](https://img.shields.io/github/stars/2noise/ChatTTS?style=social&color=white)](https://github.com/2noise/ChatTTS/stargazers) | **[ChatTTS](https://github.com/2noise/ChatTTS)** | Generative TTS optimized for dialogue, laughter/pause control, conversational agents | TTS / Conversational |
+| [![pipecat-ai/pipecat](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers) | **[Pipecat](https://github.com/pipecat-ai/pipecat)** | Python framework for real-time multimodal voice agents (VAD+ASR+LLM+TTS over WebRTC) | Voice Agent Framework |
+| [![livekit/agents](https://img.shields.io/github/stars/livekit/agents?style=social&color=white)](https://github.com/livekit/agents/stargazers) | **[LiveKit Agents](https://github.com/livekit/agents)** | Programmable ultra-low-latency voice/video agents, turn detection, WebRTC transport | Voice Agent Framework |
+| [![vocodehq/vocode](https://img.shields.io/github/stars/vocodehq/vocode?style=social&color=white)](https://github.com/vocodehq/vocode/stargazers) | **[Vocode](https://github.com/vocodehq/vocode)** | Developer library for voice LLM apps (phone, Zoom, browser streams) | Voice Agent Framework |
+| [![espnet/espnet](https://img.shields.io/github/stars/espnet/espnet?style=social&color=white)](https://github.com/espnet/espnet/stargazers) | **[ESPnet](https://github.com/espnet/espnet)** | End-to-end speech toolkit: ASR, TTS, ST, voice conversion, enhancement | Full Stack |
+| [![kaldi-asr/kaldi](https://img.shields.io/github/stars/kaldi-asr/kaldi?style=social&color=white)](https://github.com/kaldi-asr/kaldi/stargazers) | **[Kaldi](https://github.com/kaldi-asr/kaldi)** | Industry-standard C++ speech recognition research toolkit | ASR / Research |
+| [![alphacep/vosk-api](https://img.shields.io/github/stars/alphacep/vosk-api?style=social&color=white)](https://github.com/alphacep/vosk-api/stargazers) | **[Vosk](https://github.com/alphacep/vosk-api)** | Lightweight offline ASR, 20+ langs, 50MB models for mobile/embedded | ASR / Mobile |
+| [![usefulsensors/moonshine](https://img.shields.io/github/stars/usefulsensors/moonshine?style=social&color=white)](https://github.com/usefulsensors/moonshine/stargazers) | **[Moonshine](https://github.com/usefulsensors/moonshine)** | Fast compact ASR for real-time on-device transcription | ASR / Edge |
+| [![FunAudioLLM/SenseVoice](https://img.shields.io/github/stars/FunAudioLLM/SenseVoice?style=social&color=white)](https://github.com/FunAudioLLM/SenseVoice/stargazers) | **[SenseVoice](https://github.com/FunAudioLLM/SenseVoice)** | Multilingual foundation model: ASR, emotion recognition, audio event detection | ASR / Audio Understanding |
+| [![myshell-ai/MeloTTS](https://img.shields.io/github/stars/myshell-ai/MeloTTS?style=social&color=white)](https://github.com/myshell-ai/MeloTTS/stargazers) | **[MeloTTS](https://github.com/myshell-ai/MeloTTS)** | High-quality multilingual TTS, real-time CPU inference | TTS / Speed |
+| [![styletts2/StyleTTS2](https://img.shields.io/github/stars/styletts2/StyleTTS2?style=social&color=white)](https://github.com/styletts2/StyleTTS2/stargazers) | **[StyleTTS 2](https://github.com/styletts2/StyleTTS2)** | Human-level TTS via style diffusion & adversarial training | TTS / Quality |
+| [![Rikorose/DeepFilterNet](https://img.shields.io/github/stars/Rikorose/DeepFilterNet?style=social&color=white)](https://github.com/Rikorose/DeepFilterNet/stargazers) | **[DeepFilterNet](https://github.com/Rikorose/DeepFilterNet)** | Real-time speech enhancement & noise suppression (pre-ASR) | Enhancement |
+| [![AI4Bharat/IndicWhisper](https://img.shields.io/github/stars/AI4Bharat/IndicWhisper?style=social&color=white)](https://github.com/AI4Bharat/IndicWhisper/stargazers) | **[IndicWhisper / IndicTTS](https://github.com/AI4Bharat/IndicWhisper)** | ASR & TTS for Indian languages & regional dialects | Multilingual (Indic) |
+| [![whisperlive/whisperlive](https://img.shields.io/github/stars/whisperlive/whisperlive?style=social&color=white)](https://github.com/whisperlive/whisperlive/stargazers) | **[WhisperLive](https://github.com/whisperlive/whisperlive)** | Real-time streaming transcription server (faster-whisper + whisper.cpp) | Streaming ASR |
+
+> **Sorting:** By GitHub stars (descending). Star badges link to each repo's stargazers page. `style=social` badges show live counts.
+
+---
+
+## 🛠️ Frameworks for Building Custom Systems
+
+Combine best-in-class open-source components for a complete **private, low-latency Speech-to-Text & Voice AI stack**:
+
+| Layer | Recommended Components |
+|-------|------------------------|
+| **Noise Suppression & Segmentation** | Silero VAD + DeepFilterNet |
+| **Real-Time ASR & Speaker Diarization** | faster-whisper + pyannote.audio |
+| **Low-Latency Neural Voice Synthesis** | Kokoro TTS or Piper |
+| **Conversational Turn-Taking & LLM Orchestration** | Pipecat or LiveKit Agents |
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo
+2. **Add/edit** entries in `README.md` (follow existing table format)
+3. Include: **name**, **link**, **1–2 sentence description**, **category** (SaaS / open-source), and for SaaS: **pricing**, **free tier**, **company valuation**
+4. **Submit PR** with a short explanation
+
+⭐ **Star the repo** if you find it useful!
+
+---
+
+## 📜 Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+- Pricing, free tiers, and valuations are **approximate** and subject to change. Verify on vendor sites before making decisions.
+- Open-source star counts are live via badges and update automatically.
+
+---
+
+## ❤️ Support
+
+If this curated list saves you research time, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to build your own curated list
+- 📢 **Sharing** with colleagues and on social media
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and growing! 🙏
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Speech-To-Text-Voice-AI&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Speech-To-Text-Voice-AI&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Speech-To-Text-Voice-AI&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Speech-To-Text-Voice-AI&type=date&legend=top-left)
