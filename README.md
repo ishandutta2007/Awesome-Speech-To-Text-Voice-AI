@@ -43,7 +43,7 @@ The **Speech-to-Text & Voice AI** market is estimated at **$18.5B in 2024**, pro
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Description | Primary Focus |
+| GitHub_Stars | Project | Description | Primary Focus |
 |-------|---------|-------------|---------------|
 | [![openai/whisper](https://img.shields.io/github/stars/openai/whisper?style=social&color=white)](https://github.com/openai/whisper/stargazers) | **[OpenAI Whisper](https://github.com/openai/whisper)** | Foundational multilingual ASR & speech translation (680k+ hrs training) | ASR / Translation |
 | [![ggerganov/whisper.cpp](https://img.shields.io/github/stars/ggerganov/whisper.cpp?style=social&color=white)](https://github.com/ggerganov/whisper.cpp/stargazers) | **[whisper.cpp](https://github.com/ggerganov/whisper.cpp)** | Zero-dep C/C++ port for fast local/edge inference (CPU, Apple Silicon, CUDA, mobile) | ASR / Edge |
@@ -71,7 +71,7 @@ The **Speech-to-Text & Voice AI** market is estimated at **$18.5B in 2024**, pro
 | [![AI4Bharat/IndicWhisper](https://img.shields.io/github/stars/AI4Bharat/IndicWhisper?style=social&color=white)](https://github.com/AI4Bharat/IndicWhisper/stargazers) | **[IndicWhisper / IndicTTS](https://github.com/AI4Bharat/IndicWhisper)** | ASR & TTS for Indian languages & regional dialects | Multilingual (Indic) |
 | [![whisperlive/whisperlive](https://img.shields.io/github/stars/whisperlive/whisperlive?style=social&color=white)](https://github.com/whisperlive/whisperlive/stargazers) | **[WhisperLive](https://github.com/whisperlive/whisperlive)** | Real-time streaming transcription server (faster-whisper + whisper.cpp) | Streaming ASR |
 
-> **Sorting:** By GitHub stars (descending). Star badges link to each repo's stargazers page. `style=social` badges show live counts.
+> **Sorting:** By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. `style=social` badges show live counts.
 
 ---
 
@@ -103,7 +103,7 @@ Combine best-in-class open-source components for a complete **private, low-laten
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Pricing, free tiers, and valuations are **approximate** and subject to change. Verify on vendor sites before making decisions.
-- Open-source star counts are live via badges and update automatically.
+- Open-source Stars_Counts are live via badges and update automatically.
 
 ---
 
